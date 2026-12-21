@@ -6,7 +6,7 @@
 
 </div>
 <br>
-Mais de 5 anos construindo soluções com arquiteturas desacopladas, microsserviços e APIs RESTful, priorizando manutenibilidade, performance e qualidade em cada decisão técnica.
+Desenvolvedor Full Stack com mais de 7 anos de experiência, especializado em PHP/Laravel, React.js, Vue.js e TypeScript. Atuo com arquitetura de software, modernização de sistemas legados, design de APIs RESTful e integração entre aplicações heterogêneas, em monolitos e microsserviços, seguindo PSRs, SOLID e Clean Code, com o código coberto por testes automatizados.
 
 <div align="center">
 
